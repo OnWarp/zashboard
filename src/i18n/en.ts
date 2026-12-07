@@ -177,7 +177,7 @@ const en = {
     'The styles below are injected into the page as-is. Invalid rules may break the layout.',
   unavailableProxy: 'Hide unavailable proxies',
   protocolTips:
-    'You are trying to connect to an HTTP backend, but zashboard is provided via HTTPS. This may cause connection errors. Please allow insecure content in your browser settings or use the HTTP version of zashboard, such as http://board.zash.run.place.',
+    'You are trying to connect to an HTTP backend, but zashboard is provided via HTTPS. This may cause connection errors. Please allow insecure content in your browser settings or use the HTTP version of zashboard.',
   global: 'Global',
   direct: 'Direct',
   lowLatencyDesc: 'Yellow threshold',
@@ -418,6 +418,7 @@ const en = {
   earthResumeRotation: 'Resume globe rotation',
   earthExpand: 'Expand globe view',
   earthCollapse: 'Restore globe view',
+  earthWheelZoomHint: 'Hold {key} and scroll to zoom the map',
   earthConnectionLine: 'Connection route',
   earthLegend: 'Endpoint legend',
   earthLegendProxied: 'Via proxy',
